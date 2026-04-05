@@ -25,7 +25,8 @@ A lightweight desktop application that generates bulk phone number lists in any 
 
 > The app running with two output formats configured, showing a live preview and progress bar.
 
-*(Add your own screenshot here after launching the app)*
+<img width="791" height="921" alt="image" src="https://github.com/user-attachments/assets/e08b81e2-918f-44d9-83e4-148cc5cc4ece" />
+
 
 ---
 
